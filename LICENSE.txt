@@ -1,0 +1,15 @@
+Offline Inspection Lite v1.0.0 - Source Code License
+
+Copyright (c) 2026 Prayas IT Consulting Services
+
+1. Grant. Upon purchase, the licensor grants you a non-exclusive, non-transferable, worldwide, perpetual license to use, modify and compile this source code to build applications, including applications you distribute to your own end users, whether free or paid.
+
+2. Restrictions. You may not resell, sublicense, publish or redistribute this source code, or a modified version of it, as source code, a template, a starter kit or a competing code product. You may not remove copyright notices from the source.
+
+3. Third-party software. The product depends on open-source packages that remain under their own licenses (see THIRD_PARTY_NOTICES.md). Nothing in this license changes those terms.
+
+4. Sample content. Sample jobs, questions and locations are fictitious and provided for demonstration. The app icon, adaptive icon and splash artwork are original to this product. No third-party trademarks or artwork are included.
+
+5. No warranty. To the extent permitted by applicable law, the software is provided "as is", without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement. To the extent permitted by applicable law, the licensor shall not be liable for any claim, damages or other liability arising from its use. The app is a demonstration checklist and is not certified for regulated or safety-critical inspections.
+
+6. Termination. The license ends automatically if you breach section 2.
